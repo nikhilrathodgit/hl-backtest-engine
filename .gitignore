@@ -1,13 +1,17 @@
-# Virtual environment
+﻿# Virtual environments
+quant/
 venv/
-.env
+.venv/
 
 # Python cache
 __pycache__/
 *.pyc
 
-# Jupyter checkpoints
+# Jupyter
 .ipynb_checkpoints/
+
+# Environment files
+.env
 
 # OS files
 .DS_Store
